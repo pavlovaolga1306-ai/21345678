@@ -143,7 +143,7 @@ extern "C" __declspec(dllexport) BOOL wglSwapBuffers(HDC dc) {
 	return r;
 }
 STUB(BOOL,   wglSwapLayerBuffers,      (HDC a, UINT b),                                    (a, b))
-STUB(BOOL,   wglSwapMultipleBuffers,   (UINT a, CONST WGLSWAP* b),                         (a, b))
+STUB(DWORD,   wglSwapMultipleBuffers,   (UINT a, CONST WGLSWAP* b),                         (a, b))
 STUB(BOOL,   wglUseFontBitmapsA,       (HDC a, DWORD b, DWORD c, DWORD d),                 (a, b, c, d))
 STUB(BOOL,   wglUseFontBitmapsW,       (HDC a, DWORD b, DWORD c, DWORD d),                 (a, b, c, d))
 STUB(BOOL,   wglUseFontOutlinesA,      (HDC a, DWORD b, DWORD c, DWORD d, FLOAT e, FLOAT f, int g, LPGLYPHMETRICSFLOAT h), (a,b,c,d,e,f,g,h))
